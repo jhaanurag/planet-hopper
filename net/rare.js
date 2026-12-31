@@ -27,7 +27,7 @@ async function join(c) {
 }
 
 window.rare = {
-	tour: (location.hash.match(/^#tour=(\d+-\d+)$/) || ['', ''])[1],
+	tour: (location.hash.match(/^#tour=(\d+-\d+|at[\d,]+)$/) || ['', ''])[1],
 	wanted,
 	join: (c) => { join(c); },
 	link: () => location.href.split('#')[0] + '#with=' + code,
